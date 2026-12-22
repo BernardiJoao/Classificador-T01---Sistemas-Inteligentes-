@@ -2,8 +2,6 @@
 
 Comparação entre **árvores de decisão (CART)** e **redes neurais (MLP)** para classificar vítimas de acidentes em quatro categorias de triagem, a partir de sinais vitais e lesões. Projeto desenvolvido para a disciplina de Sistemas Inteligentes (UTFPR).
 
-> ⚠️ Os dados são sintéticos. Este projeto tem fins acadêmicos e **não deve ser usado em decisões clínicas**.
-
 ## O problema
 
 | Classe | Triagem  |
